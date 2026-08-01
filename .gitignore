@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 편집기
+.vscode/
+.idea/
+*.swp
+
+# 임시/백업
+~$*
+*.tmp
+*.bak
+_to_delete/
+
+# 의존성·빌드 (나중에 웹 배포용 코드가 들어올 자리)
+node_modules/
+.vercel/
+.env
+.env.local
