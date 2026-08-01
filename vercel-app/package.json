@@ -1,0 +1,20 @@
+{
+  "name": "retreat-supplies-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2026 중등부 여름 수련회 준비물 관리 (Vercel + Upstash Redis)",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test": "node test-app.js"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.35.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
