@@ -19,3 +19,4 @@ node_modules/
 .vercel/
 .env
 .env.local
+_to_delete/
